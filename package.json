@@ -23,8 +23,8 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "typescript": "^7.0.2"
   },
   "description": "TikTok-style feed of 90-second study clips, picked from what Hacker News readers recommend. Free, no login.",
