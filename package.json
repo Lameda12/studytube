@@ -18,14 +18,14 @@
     "build:data": "node scripts/build.mjs"
   },
   "dependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
   },
   "description": "TikTok-style feed of 90-second study clips, picked from what Hacker News readers recommend. Free, no login.",
   "license": "MIT",
